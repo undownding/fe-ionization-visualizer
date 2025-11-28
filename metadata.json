@@ -1,0 +1,5 @@
+{
+  "name": "Fe Ionization Visualizer",
+  "description": "A 3D interactive visualization of an Iron (Fe) atom transforming into an Fe+ ion using React Three Fiber.",
+  "requestFramePermissions": []
+}
